@@ -1,25 +1,15 @@
-### Hi there 👋
+### Software Engineer (Backend / Infrastructure)
 
-<!--
-**ushinohama966/ushinohama966** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer with experience in backend development and infrastructure. I enjoy working with Rust and Go.  
+バックエンド開発とインフラの経験があるソフトウェアエンジニアです。RustとGoが好きです。
 
-Here are some ideas to get you started:
+- **Interests**: Distributed Systems, Database Internals, Linux Kernel, AI Agents
+- **Links**: [Zenn](https://zenn.dev/almond191)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+<summary><sub>.</sub></summary>
 
-<p align="left"> 
-  <img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ushinohama966&layout=compact&show_icons=true&theme=onedark" />
-  <img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=ushinohama966&theme=onedark&show_icons=ture" />
-</p>
+- **Name**: k.ushinohama（牛之濱 貴心）
+- **Based in**: Osaka, Japan (From Nara)
 
-<!--
-[![trophy](https://github-profile-trophy.vercel.app/?username=ushinohama966)](https://github.com/ryo-ma/github-profile-trophy)
--->
+</details>

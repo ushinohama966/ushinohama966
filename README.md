@@ -4,7 +4,7 @@ Software engineer with experience in backend development and infrastructure. I e
 バックエンド開発とインフラの経験があるソフトウェアエンジニアです。RustとGoが好きです。
 
 - **Interests**: Distributed Systems, Database Internals, Linux Kernel, AI Agents
-- **Links**: [Zenn](https://zenn.dev/almond191)
+- **Links**: [Zenn](https://zenn.dev/almond191) / [X(Twitter)](https://x.com/k_ushinohama)
 
 <details>
 <summary><sub>.</sub></summary>
